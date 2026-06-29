@@ -1,0 +1,33 @@
+.notification-filter {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+  padding: 16px 20px;
+  background-color: #f8fafc;
+  border: 1px solid #dbeafe;
+  border-radius: 10px;
+}
+
+.notification-filter label {
+  font-weight: 600;
+  color: #1e3a8a;
+}
+
+.notification-filter select {
+  padding: 8px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.notification-filter select:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.notification-filter span {
+  color: #64748b;
+}
